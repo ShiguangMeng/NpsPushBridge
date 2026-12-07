@@ -7,6 +7,16 @@
 
 手机（或平板 / 另一台电脑 / 树莓派）只要往本机发一个 HTTP 请求，内容就会立刻出现在灵动岛顶部的通知里。
 
+| 项 | 值 |
+| --- | --- |
+| 插件标识 | `com.nps.pushbridge` |
+| 程序集 | `NpsPushBridge.dll` |
+| 宿主要求 | NotchPeninsula 现代插件契约（`net10.0-windows10.0.19041.0`） |
+
+**安装**：从[插件市场](https://nps.georgewu.top/market)搜索「局域网推送网桥」，或下载 `NpsPushBridge.dll` 放进 `plugins\` 后重启宿主。
+
+**文档**：[配置教程](https://nps-plugins.yzhdemeng.dpdns.org/guide/pushbridge) ｜ [更新日志](https://nps-plugins.yzhdemeng.dpdns.org/changelog/pushbridge)
+
 ```
 ┌──────────┐   POST http://192.168.1.10:1403/        ┌────────────────────┐
 │  手机 /  │   {"kind":"手机消息","title":"…",       │  NpsPushBridge 插件 │
